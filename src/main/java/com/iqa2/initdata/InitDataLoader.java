@@ -3,16 +3,18 @@ package com.iqa2.initdata;
 import com.iqa2.controller.InterviewQuestionController;
 import com.iqa2.dto.InterviewQuestionDto;
 import jakarta.annotation.PostConstruct;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
+@RequiredArgsConstructor
 @Service
 public class InitDataLoader {
     private final InterviewQuestionController interviewQuestionController;
 
-    public InitDataLoader(InterviewQuestionController interviewQuestionController) {
-        this.interviewQuestionController = interviewQuestionController;
-    }
+//    public InitDataLoader(InterviewQuestionController interviewQuestionController) {
+//        this.interviewQuestionController = interviewQuestionController;
+//    }
 
     @PostConstruct
     public void init() {

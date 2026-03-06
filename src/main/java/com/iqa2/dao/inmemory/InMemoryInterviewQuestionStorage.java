@@ -2,6 +2,9 @@ package com.iqa2.dao.inmemory;
 
 import com.iqa2.dao.InterviewQuestionStorage;
 import com.iqa2.model.InterviewQuestion;
+import lombok.AllArgsConstructor;
+import lombok.NoArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
@@ -11,7 +14,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
 @Component
-public class InMemoryInterviewQuestionStorage  implements InterviewQuestionStorage {
+public class InMemoryInterviewQuestionStorage implements InterviewQuestionStorage {
 
     private final AtomicLong lastIdentifier;
 

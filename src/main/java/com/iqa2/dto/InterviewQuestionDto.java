@@ -1,14 +1,18 @@
 package com.iqa2.dto;
 
+import lombok.*;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
 @Service
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class InterviewQuestionDto {
     Long id;
     String question;
     String answer;
-
+/*
     public InterviewQuestionDto() {
     }
 
@@ -17,11 +21,11 @@ public class InterviewQuestionDto {
         this.question = question;
         this.answer = answer;
     }
-
+*/
     public InterviewQuestionDto(String question, String answer) {
         this(null, question, answer);
     }
-
+/*
     public Long getId() {
         return id;
     }
@@ -54,4 +58,5 @@ public class InterviewQuestionDto {
             ", answer='" + answer + '\'' +
             '}';
     }
+*/
 }

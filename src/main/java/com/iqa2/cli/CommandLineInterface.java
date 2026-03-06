@@ -2,11 +2,13 @@ package com.iqa2.cli;
 
 import com.iqa2.controller.InterviewQuestionController;
 import com.iqa2.dto.InterviewQuestionDto;
+import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
 import java.util.Scanner;
 
+@AllArgsConstructor
 @Component
 public class CommandLineInterface {
     public static final String ADD_INTERVIEW_QUESTION_MENU_TEXT = """
@@ -18,9 +20,9 @@ public class CommandLineInterface {
 
     private static final String APP_WELCOME_TEXT = "WELCOME TO JAVA INTERVIEW QUESTION APP!";
 
-    public CommandLineInterface(InterviewQuestionController interviewQuestionController) {
-        this.interviewQuestionController = interviewQuestionController;
-    }
+//    public CommandLineInterface(InterviewQuestionController interviewQuestionController) {
+//        this.interviewQuestionController = interviewQuestionController;
+//    }
 
     public static final String APP_MENU_TEXT = """
         Доступные комманды:
@@ -85,7 +87,6 @@ public class CommandLineInterface {
         }
 
     }
-
 
     private CliCommandParsingResult getInputFromCli(Scanner scanner) {
         CliCommands command;
